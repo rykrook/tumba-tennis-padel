@@ -6,7 +6,7 @@ import {
 } from 'lucide-react'
 import logo from '../assets/tumbatklogga.png'
 
-const BOOK_URL = 'https://www.matchi.se/facilities/tumbatk'
+const BOOK_URL = 'https://tumbaracketomotion.goactivebooking.com'
 
 const primaryLinks = [
   { to: '/tennis', label: 'Tennis' },
