@@ -195,7 +195,7 @@ export default function Navbar() {
               className="btn-accent mt-4 w-full"
             >
               <Ticket className="w-5 h-5" />
-              Boka bana på Matchi.se
+              Boka bana
             </a>
 
             <h4 className="text-sm font-semibold text-accent uppercase tracking-widest mt-8 mb-3">Klubben</h4>
